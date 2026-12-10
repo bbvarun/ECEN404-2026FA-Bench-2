@@ -8,7 +8,7 @@ BenchAnalyzer is a portable, battery-powered communication analyzer capable of c
 
 - **403:** Initial subsystem designs, prototypes, reports, and presentations developed during the first semester.
 - **404:** Final integrated firmware, application source code, PCB design files, enclosure designs, reports, presentations, and system verification materials.
-- **Final_Documentation:** Final project report, ConOps, FSR, ICD, and supporting documentation.
+- **Reports:** Final project report, ConOps, FSR, ICD, and supporting documentation.
 - **Media:** Project photographs, application screenshots, and demonstration videos.
 
 ## Team Members
